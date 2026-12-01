@@ -50,7 +50,7 @@ def calculadora():
             except ValueError:
                 print("Error: Debes ingresar números válidos")
         else:
-            print("Opción inválida. Intenta de nuevo.")
+            print("Opción inválida. Intenta de nuevo-----.")
 
 if __name__ == "__main__":
     calculadora()
